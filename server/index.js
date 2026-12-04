@@ -134,7 +134,7 @@ async function main() {
   /* ---------- Deepgram Voice Agent WS proxy ---------- */
   attachVoiceAgentProxy(httpServer);
 
-  httpServer.listen(PORT, () => {
+  httpServer.listen(PORT, "0.0.0.0", () => {
     logger.info('server_listening', { port: PORT, clientUrl: CLIENT_URL });
   });
 
