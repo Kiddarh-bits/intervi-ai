@@ -19,6 +19,7 @@ const bucket = process.env.AWS_S3_BUCKET;
 
 const s3 = new S3Client({
   region,
+  endpoint: process.env.AWS_S3_ENDPOINT || undefined,
   credentials:
     process.env.AWS_ACCESS_KEY_ID && process.env.AWS_SECRET_ACCESS_KEY
       ? {
